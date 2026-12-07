@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#241044">
+<meta name="theme-color" content="#2563eb">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -16,13 +16,11 @@
 <style>
 :root{--ink:#172033;--muted:#687386;--line:#e7eaf0;--blue:#2563eb;--soft:#f6f8fc}
 *{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.7}
-.wrap{width:min(1080px,92%);margin:auto}.top{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
-.nav{height:70px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:25px;font-weight:900;letter-spacing:.5px;color:var(--blue)}.tag{font-size:13px;color:var(--muted)}
-.banner{padding:22px 0 0}.banner img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 8px 28px #17203318}.banner-note{text-align:center;color:var(--muted);font-size:13px;margin:8px 0 0}
+.wrap{width:min(1080px,92%);margin:auto}.top{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}\n.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:12px}.logo{font-size:clamp(20px,4vw,27px);font-weight:900;letter-spacing:.3px;color:var(--blue)}.tag{font-size:13px;color:var(--muted)}\n.banner{padding:18px 0 0}.banner img{display:block;width:100%;aspect-ratio:8/3;object-fit:cover;border-radius:18px;box-shadow:0 8px 28px #17203318}.banner-note{text-align:center;color:var(--muted);font-size:13px;margin:8px 0 0}
 .hero{text-align:center;padding:35px 0}.pill{display:inline-block;background:#eff6ff;color:#1d4ed8;border-radius:30px;padding:5px 14px;font-size:13px;font-weight:bold}
 h1{font-size:clamp(30px,6vw,48px);line-height:1.25;margin:15px 0 8px}.intro{color:var(--muted);max-width:620px;margin:auto}
 .section{padding:18px 0 55px}.section h2{text-align:center;font-size:26px;margin:0}.sub{text-align:center;color:var(--muted);margin:4px 0 25px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{border:1px solid var(--line);border-radius:18px;padding:20px;background:#fff;box-shadow:0 7px 24px #1720330a;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}.card{border:1px solid var(--line);border-radius:18px;padding:20px;background:#fff;box-shadow:0 7px 24px #1720330a;text-align:center}
 .uc{font-size:30px}.card h3{font-size:18px;margin:7px 0}.qty{color:var(--muted);font-size:14px}.price{font-size:25px;font-weight:900;color:var(--blue);margin:10px 0 14px}
 .btn{width:100%;border:0;border-radius:11px;padding:13px 16px;background:var(--blue);color:#fff;font-weight:bold;font-size:16px;cursor:pointer}.btn:hover{background:#1d4ed8}
 .order{margin:28px auto 0;max-width:680px;border:1px solid var(--line);border-radius:22px;padding:24px;background:var(--soft)}.order h2{margin:0 0 8px;font-size:25px;text-align:center}.order>p{color:var(--muted);font-size:14px;margin:0 0 15px;text-align:center}
@@ -32,13 +30,13 @@ label{display:block;font-weight:bold;font-size:14px;margin:13px 0 6px}select,inp
 .reward{margin:18px auto 0;padding:14px 16px;border-radius:13px;background:#fff7e8;border:1px solid #fed7aa;color:#8a4b08;text-align:center;font-weight:bold}
 .notice{margin:18px auto 0;max-width:760px;padding:13px 16px;border:1px solid #dbeafe;background:#f8fbff;border-radius:12px;color:#46556d;font-size:13px}
 footer{border-top:1px solid var(--line);padding:20px 0;text-align:center;color:#8791a1;font-size:13px}
-@media(max-width:520px){.nav{height:62px}.tag{font-size:11px}.hero{padding-top:30px}.card{padding:17px}.banner img{border-radius:12px}.fields{grid-template-columns:1fr}.wallets{grid-template-columns:1fr}.order{padding:18px}}
+@media(max-width:520px){.wrap{width:min(100% - 28px,1080px)}.nav{min-height:66px;flex-direction:column;justify-content:center;gap:0;padding:8px 0}.logo{font-size:23px;line-height:1.25}.tag{font-size:11px}.banner{padding-top:12px}.banner img{aspect-ratio:16/7;border-radius:12px}.hero{padding:26px 0}.hero h1{font-size:clamp(27px,8vw,36px)}.intro{font-size:15px}.section{padding-bottom:36px}.grid{grid-template-columns:1fr;gap:12px}.card{padding:17px}.fields{grid-template-columns:1fr}.wallets{grid-template-columns:1fr}.order{padding:18px;margin-top:22px}select,input{font-size:16px}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap nav"><div class="logo">Toty UC Store</div><div class="tag">متجر شحن PUBG Mobile Global</div></div></header>
 <main>
-<section class="banner wrap"><img src="./toty-banner.jpg" alt="إعلان متجر Toty UC Store لشحن PUBG Mobile"><p class="banner-note">الأسعار المعتمدة وتفاصيل الطلب موجودة في قسم الباقات أدناه.</p></section>
+<section class="banner wrap"><img src="./toty-banner.svg" alt="إعلان متجر Toty UC Store لشحن PUBG Mobile"><p class="banner-note">الأسعار المعتمدة وتفاصيل الطلب موجودة في قسم الباقات أدناه.</p></section>
 <section class="hero wrap"><span class="pill">شحن شدات PUBG Mobile Global</span><h1>اختار باقتك <span style="color:#2563eb">وادفع بسهولة</span></h1><p class="intro">اختار عدد الشدات واملأ بيانات الطلب وحدد وسيلة الدفع، وبعدها ابعت طلبك للتأكيد عبر واتساب.</p></section>
 <section class="section wrap">
 <h2>باقات UC</h2><p class="sub">الأسعار بالجنيه المصري</p>
